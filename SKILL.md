@@ -10,6 +10,7 @@ description: 使用已登录的 Ego 浏览器下载 Google Flow 项目中的现�
 ## 优先取回现有作品
 
 1. 运行 `python flow-batch tabs`，按项目核对标签。下面的 p1 和 ASSET_ID 均需替换。若项目不明确，先询问。
+   若没有目标标签，仅使用用户提供的 https://flow.google.com/project/ 项目地址运行 `python flow-batch open --url "项目网址"`。保存草稿后再操作。禁止用 open 打开其他域名。用户正在控制空间时先等待明确交还。
 2. 运行 `python flow-batch assets --tab p1 --kind image`。根据用户指定的作品匹配唯一资产，视频改用 video。
 3. 图片用 `python flow-batch download-image --tab p1 --asset ASSET_ID --output outputs/result`。视频用 `python flow-batch download --tab p1 --asset ASSET_ID --output outputs/result.mp4`。选择未占用的文件名。
 4. 仅在 complete 后报告返回的 file、实际尺寸和校验结果。图片会优先请求原尺寸，失败时可能取得较小版本。不要把回退结果称为原图。遇到 blocked 或 generated 时保留资产编号和临时文件，核对原因。绝不为下载失败重新生成。

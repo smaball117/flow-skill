@@ -14,3 +14,14 @@ quote*.json
 *.jpeg
 prompt*.txt
 .env
+
+*.sqlite*
+*.db
+*.zip
+*.webm
+*.mov
+*.json
+.env.*
+*.log
+*.pem
+*.key
