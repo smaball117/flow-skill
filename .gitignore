@@ -1,0 +1,16 @@
+state/
+history/
+outputs/
+__pycache__/
+*.pyc
+*.part
+*.mp4
+*.jpg
+*.png
+quote*.json
+.DS_Store
+
+*.webp
+*.jpeg
+prompt*.txt
+.env
